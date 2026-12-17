@@ -1,9 +1,0 @@
-{
-  "subject": "acct:nobody@msgtube.com",
-  "links": [
-    {
-      "rel": "http://openid.net/specs/connect/1.0/issuer",
-      "href": "https://tailscale-2026-rbwvu4.us1.zitadel.cloud"
-    }
-  ]
-}
